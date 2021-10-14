@@ -1,1 +1,1 @@
-Welcome to the atom wiki!
+Welcome to the atom wiki!Click to Check [API](https://liu1009xf.github.io/atom/) Doc.
