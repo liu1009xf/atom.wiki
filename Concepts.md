@@ -1,7 +1,7 @@
 # Trader
 
 ## Definition
-Trader is a concept that contains that defines the trading limitations, execution permissions, authorization flows and base currency so on for a single or a set of strategies that given trader will be trading with. 
+Trader is a concept that defines the trading limitations, execution permissions, authorization flows and base currency so on for a single or a set of strategies that given trader will be trading with. 
 
 
 ## Trading Limitations
@@ -12,3 +12,8 @@ Trader can have a specific set of permissions, for example stock order can be se
 
 ## Base currency
 Base currency can be set so that profit and loss can be marked and calculated in base currency. 
+
+# Strategy
+
+## Definition
+A strategy is a concept that contains a set of instructions up on different type of events. For example, we can define onTickEvent, as buy if ask Price is greater than ma120. or we can define onAltEvent as buy if news states that earning beats expectation more than 15%.
